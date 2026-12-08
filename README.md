@@ -13,6 +13,33 @@
 
 ---
 
+## From problem to solution
+
+<p align="center"><img src="assets/cinematic-storyboard.svg" width="100%" alt="See the road. Understand the damage. — visual explanation of the problem, mechanism and output"></p>
+
+### The problem
+
+Road imagery contains multiple overlapping visual signals. A faded marking or small pavement crack can be difficult to localize consistently, especially when lighting and surface texture change.
+
+### The solution
+
+The project separates road-marking and road-damage detection objectives, uses YOLO model artifacts and offers an interactive inference application. A detector predicts candidate class labels and locations; an engineer can review the resulting visual evidence.
+
+### Understand the mechanism
+
+| Stage | Implementation and interpretation |
+|---|---|
+| **Input** | Road images or video and task-specific checkpoint selection. |
+| **Mechanism** | YOLO single-stage object detection; predicted boxes are filtered and visualized by the inference workflow. |
+| **Output** | Annotated candidates for review, alongside the repository's documented experimental comparison. |
+| **Validation** | Review exact dataset splits, checkpoint provenance, mAP at defined IoU thresholds and hardware-specific inference timings. Historical tables are not new audited measurements. |
+
+<p align="center"><a href="app.py"><img alt="Application source" src="https://img.shields.io/badge/Application%20source-0f766e?style=for-the-badge"></a> <a href="#experimental-evaluation"><img alt="Evaluation" src="https://img.shields.io/badge/Evaluation-315ca8?style=for-the-badge"></a> <a href="#reproducibility-guide"><img alt="Reproducibility" src="https://img.shields.io/badge/Reproducibility-334155?style=for-the-badge"></a></p>
+
+*This visual is an original conceptual illustration, not a model output or proof of a deployed system.*
+
+---
+
 ## Visual research atlas
 
 <p align="center"><img src="docs/research-system-atlas.svg" alt="Intelligent Infrastructure Assessment conceptual detection and implementation map" width="100%"></p>
