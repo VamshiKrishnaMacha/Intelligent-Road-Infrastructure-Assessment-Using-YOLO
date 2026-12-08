@@ -13,6 +13,24 @@
 
 ---
 
+## Visual research atlas
+
+<p align="center"><img src="docs/research-system-atlas.svg" alt="Intelligent Infrastructure Assessment conceptual detection and implementation map" width="100%"></p>
+
+A comparative computer vision research repository that documents road marking and damage detection with YOLO architectures, checkpoint artifacts, an interactive inference app and containerization. It provides a basis for discussing localization quality, detector trade-offs and deployment reproducibility.
+
+<p align="center"><a href="#system-architecture"><img src="https://img.shields.io/badge/EXPLORE-ARCHITECTURE-0F766E?style=for-the-badge" alt="Architecture"></a> <a href="#repository-structure"><img src="https://img.shields.io/badge/BROWSE-SOURCE-2563EB?style=for-the-badge" alt="Source"></a> <a href="#experimental-evaluation"><img src="https://img.shields.io/badge/ENGINEERING-DETAILS-334155?style=for-the-badge" alt="Details"></a></p>
+
+**Technical competencies:** Computer Vision, Deep Learning, Object Detection, YOLO, YOLOv8, YOLOv11, Ultralytics, PyTorch, Transfer Learning, Bounding Box Regression, Intersection over Union, Mean Average Precision, Precision, Recall, F1 Score, Dataset Engineering, Data Augmentation, Model Evaluation, Streamlit, Docker, Intelligent Transportation Systems, Infrastructure Inspection.
+
+<details><summary><b>Validation context and engineering considerations</b></summary>
+
+The historical README contains performance tables and dataset descriptions. These were preserved, not re-measured or independently validated. Benchmark claims require matching checkpoints, exact split manifests, hardware and inference settings; cross-dataset scores should not be compared as though they came from an identical task.
+
+</details>
+
+---
+
 ## Executive Summary
 
 This repository presents a production-ready computer vision system for automated road infrastructure assessment, deploying state-of-the-art YOLO object detection architectures to address two critical transportation maintenance challenges simultaneously: road marking detection and road damage identification. The dual-task capability distinguishes this project from single-purpose detection systems, offering a comprehensive evaluation framework that can be deployed directly to municipal engineering workflows or integrated into autonomous vehicle perception pipelines.
